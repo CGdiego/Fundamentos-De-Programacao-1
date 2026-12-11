@@ -4,3 +4,6 @@
 [submodule "Projeto02-FP1"]
 	path = Projeto02-FP1
 	url = https://github.com/CGdiego/Projeto02-FP1
+[submodule "Projeto03-FP1"]
+	path = Projeto03-FP1
+	url = https://github.com/CGdiego/Projeto03-FP1.git
